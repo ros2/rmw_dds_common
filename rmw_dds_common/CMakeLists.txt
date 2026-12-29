@@ -33,6 +33,7 @@ add_library(${PROJECT_NAME}_library
   src/context.cpp
   src/gid_utils.cpp
   src/graph_cache.cpp
+  src/name_utils.cpp
   src/qos.cpp
   src/time_utils.cpp)
 
@@ -97,6 +98,11 @@ if(BUILD_TESTING)
   ament_add_gmock(test_gid_utils test/test_gid_utils.cpp)
   if(TARGET test_gid_utils)
     target_link_libraries(test_gid_utils ${PROJECT_NAME}_library)
+  endif()
+
+  ament_add_gmock(test_name_utils test/test_name_utils.cpp)
+  if(TARGET test_name_utils)
+    target_link_libraries(test_name_utils ${PROJECT_NAME}_library rmw::rmw)
   endif()
 
   ament_add_gmock(test_qos test/test_qos.cpp)
