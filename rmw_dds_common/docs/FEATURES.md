@@ -12,3 +12,4 @@ This package includes:
   - [Comparison utilities and some C++ operator overloads](rmw_dds_common/include/rmw_dds_common/gid_utils.hpp) for `rmw_gid_t` instances
   - [Conversion utilities](rmw_dds_common/include/rmw_dds_common/gid_utils.hpp) between `rmw_dds_common/msg/Gid` messages and `rmw_gid_t` instances
   - A function for checking the compatibility of two QoS profiles, [`qos_profile_check_compatible`](rmw_dds_common/include/rmw_dds_common/qos.hpp)
+  - A function for checking if a demangled DDS topic name is a valid ROS topic or service name, [`is_valid_ros_name`](rmw_dds_common/include/rmw_dds_common/name_utils.hpp)
